@@ -59,6 +59,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [0542-01-matrix](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0542-01-matrix/) | Medium |
 | [0561-array-partition](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0561-array-partition/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
+| [0594-longest-harmonious-subsequence](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0704-binary-search](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0729-my-calendar-i](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0729-my-calendar-i/) | Medium |
 | [0731-my-calendar-ii](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0731-my-calendar-ii/) | Medium |
@@ -121,6 +122,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [0455-assign-cookies](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0455-assign-cookies/) | Easy |
 | [0475-heaters](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0475-heaters/) | Medium |
 | [0561-array-partition](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0561-array-partition/) | Easy |
+| [0594-longest-harmonious-subsequence](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0888-fair-candy-swap](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0888-fair-candy-swap/) | Easy |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
@@ -447,6 +449,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [0349-intersection-of-two-arrays](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0389-find-the-difference](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0389-find-the-difference/) | Easy |
+| [0594-longest-harmonious-subsequence](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0888-fair-candy-swap](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0888-fair-candy-swap/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
@@ -457,6 +460,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [0003-longest-substring-without-repeating-characters](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0594-longest-harmonious-subsequence](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -618,6 +622,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0561-array-partition](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0561-array-partition/) | Easy |
+| [0594-longest-harmonious-subsequence](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
