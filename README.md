@@ -83,6 +83,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [1539-kth-missing-positive-number](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [2089-find-target-indices-after-sorting-array](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2643-row-with-maximum-ones](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2643-row-with-maximum-ones/) | Easy |
 ## Two Pointers
@@ -130,6 +131,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2089-find-target-indices-after-sorting-array](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,6 +270,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [2089-find-target-indices-after-sorting-array](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
