@@ -86,6 +86,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [2089-find-target-indices-after-sorting-array](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2643-row-with-maximum-ones](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2643-row-with-maximum-ones/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -107,6 +108,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [1346-check-if-n-and-its-double-exist](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -132,6 +134,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [1346-check-if-n-and-its-double-exist](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -271,6 +274,7 @@ It will now contain all my leetcode submissions that i will do moving forward
 | [1539-kth-missing-positive-number](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/UnnatiAgarwal08/LeetCode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
